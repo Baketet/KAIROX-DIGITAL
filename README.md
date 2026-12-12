@@ -1,42 +1,43 @@
-# KAIROX DIGITAL — Website Studio
+# KAIROX — Digital Culture & Discovery
 
-Responsive multi-page frontend built with HTML, CSS and vanilla JavaScript.
+KAIROX is an independent digital publication exploring technology and AI, football culture, and practical digital discovery.
 
 ## Live website
 https://baketet.github.io/KAIROX-DIGITAL/
 
-## Frontend pages
-- index.html — studio homepage
-- services.html — service overview
-- work.html — internal design concepts, not client case studies
-- about.html — studio principles
-- project.html — legacy enquiry form that opens an email draft
-- builder.html / builder.js — early-access brief form and limited visual concept preview
+## Editorial sections
+- `index.html` — publication homepage and featured dispatches
+- `tech.html` — technology, AI and digital safety
+- `football.html` — football stories and tactical explainers
+- `discover.html` — digital tools, skills and online opportunity literacy
+- `article-*.html` — individual editorial articles
+- `about.html` — publication mission and positioning
+- `contact.html` — editorial and business contact
+- `editorial.html` — sourcing, originality, corrections and disclosure standards
+- `privacy.html` — preliminary privacy notice
+- `media.css` / `media.js` — liquid-glass editorial styling and small client-side enhancements
 
-## Backend foundation (scaffold only)
-- `supabase/migrations/202612120001_initial_builder_schema.sql` — projects table, owner-only read policy and server-managed monthly preview quota.
-- `supabase/functions/generate-preview/index.ts` — authenticated Edge Function that validates a brief, requests structured website copy from the OpenAI Responses API and saves an unpaid preview project.
-- `supabase/config.toml` — Edge Function JWT verification configuration.
-- `BACKEND_SETUP.md` — setup instructions, API contract and security boundaries.
+The visual direction intentionally retains the existing premium dark interface: translucent glass panels, soft cyan/blue/violet light, restrained gradients, responsive layouts and subtle motion.
 
-The backend code has been added to the repository but has NOT been linked to or deployed to a Supabase project. The public builder page does not yet have login or call the Edge Function. AI generation is therefore not active.
+## Publishing and monetization status
+The site is a static publication hosted on GitHub Pages. It currently has no user accounts, newsletter, comments, analytics integration, advertising tags, affiliate tracking, payment processing or CMS. No advertising revenue is currently being generated.
 
-## Security design
-- The browser must never receive Supabase service-role/secret keys or the OpenAI API key.
-- Edge Function validates the signed-in user's JWT.
-- Project creation and payment-state changes are server-only.
-- Row Level Security allows owners to read only their own project records.
-- No client INSERT/UPDATE/DELETE policies exist for projects.
-- AI output is structured text, not executable HTML or JavaScript.
-- Payment checkout, verified payment webhooks, source packaging and publishing are not implemented.
+Future monetization may include clearly disclosed display advertising, affiliate partnerships, sponsorships and original digital products. These should only be activated after audience validation, policy review and the relevant disclosures.
 
-## Enquiry handling
-The legacy project form opens a pre-addressed email draft. The visitor must review and send it. It does not store enquiries.
+## Backend scaffold retained but inactive
+The repository retains the earlier experimental website-builder backend scaffold:
+- `supabase/migrations/202612120001_initial_builder_schema.sql`
+- `supabase/functions/generate-preview/index.ts`
+- `supabase/config.toml`
+- `BACKEND_SETUP.md`
 
-## Hosting and deployment
-- Static frontend: GitHub Pages
-- Repository: https://github.com/Baketet/KAIROX-DIGITAL
-- No custom domain connected.
+This scaffold is not connected to the public KAIROX publication, has not been deployed to a Supabase project and does not provide live AI generation or payment functionality. The old builder route now redirects to the publication homepage. Do not accept payments or represent the scaffold as a production service.
 
-## Honest current status
-The public site remains a static frontend prototype. Backend source files are scaffolded but require a Supabase project, database migration, Edge Function deployment, Auth configuration and server-side secrets before AI generation can work. Do not accept real payments or promise secure pay-to-unlock delivery until payment verification and delivery authorization are implemented and tested.
+## Search basics
+- `robots.txt` allows public crawling and points to `sitemap.xml`.
+- Canonical URLs use the current GitHub Pages address.
+- Each editorial page includes a title and description.
+- Search Console ownership verification and analytics are not yet configured.
+
+## Development
+Plain HTML, CSS and vanilla JavaScript. No build step or paid hosting is required.

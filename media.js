@@ -1,0 +1,1 @@
+document.querySelectorAll('[data-story-search]').forEach(input=>{input.addEventListener('input',()=>{const q=input.value.trim().toLowerCase();document.querySelectorAll('[data-story-grid] .story-card').forEach(card=>{card.hidden=!card.textContent.toLowerCase().includes(q)})})});

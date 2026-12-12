@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://baketet.github.io/KAIROX-DIGITAL/sitemap.xml
