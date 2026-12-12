@@ -12,3 +12,30 @@
 @media(max-width:850px){.hero{gap:25px}.hero-art{min-height:360px}.grid-3{grid-template-columns:1fr 1fr}.process{grid-template-columns:1fr 1fr}.nav-tabs a{padding:10px 11px}.nav-action{display:none}}
 @media(max-width:640px){.wrap{width:calc(100% - 32px)}.site-header{top:7px;padding-top:7px}.nav-shell{width:calc(100% - 14px);padding:8px 10px 8px 13px}.menu-toggle{display:block}.nav-tabs{display:none;position:absolute;top:62px;left:10px;right:10px;padding:10px;border-radius:20px;flex-direction:column;align-items:stretch;background:rgba(8,13,24,.95)}.nav-tabs.open{display:flex}.nav-tabs a{text-align:center}.hero{grid-template-columns:1fr;padding:76px 0 50px;gap:12px;min-height:0}.hero h1{font-size:49px}.lead{font-size:14px}.hero-art{min-height:340px;margin:0 5px}.showcase{width:96%}.preview{min-height:250px;padding:20px}.preview-kicker{margin-top:40px}.preview h3{font-size:29px}.chip-a{right:-5px;top:24px}.chip-b{left:-7px;bottom:20px}.section{padding:65px 0}.section-head{display:block}.section-head p{margin-top:15px}.grid-3,.two-col{grid-template-columns:1fr}.service-card{min-height:0}.page-hero{padding:76px 0 35px}.page-hero h1{font-size:45px}.process{grid-template-columns:1fr 1fr}.band{display:block}.band .btn{margin-top:20px}.form-grid{grid-template-columns:1fr}.field.full{grid-column:auto}.footer-row{display:block}.footer-row p{margin-top:10px}.dock-wrap{bottom:10px}.dock{gap:3px;padding:6px}.dock a{min-width:38px;height:40px;padding:0 10px}.dock .dock-label{font-size:10px}}
 @media(prefers-reduced-motion:reduce){*,*:before,*:after{scroll-behavior:auto!important;transition:none!important;animation:none!important}.reveal{opacity:1;transform:none}}
+
+/* KAIROX DIGITAL website-builder prototype */
+.builder-layout{display:grid;grid-template-columns:minmax(0,.92fr) minmax(0,1.08fr);gap:20px;align-items:start}
+.preview-shell{padding:22px;border-radius:28px;position:sticky;top:100px;overflow:hidden}
+.preview-heading{display:flex;align-items:flex-start;justify-content:space-between;gap:12px;margin-bottom:17px}
+.preview-heading h2{font:800 22px Manrope;letter-spacing:-.04em;margin:8px 0 0;overflow-wrap:anywhere}
+.preview-lock{font:700 8px Manrope;letter-spacing:.12em;color:var(--cyan);border:1px solid #86f3e044;padding:8px 10px;border-radius:999px;white-space:nowrap}
+.mock-site{border:1px solid #ffffff1a;border-radius:18px;overflow:hidden;background:#f4f3ef;color:#17202b;min-height:350px}
+.mock-nav{display:flex;justify-content:space-between;align-items:center;padding:15px 17px;background:#fff;font:700 8px Manrope;letter-spacing:.07em;gap:10px}
+.mock-nav span{font-size:7px;color:#67717d}
+.mock-hero{padding:36px 22px 32px;background:linear-gradient(135deg,#dff6f0,#e5eaff)}
+.mock-kicker{font:800 8px Manrope;letter-spacing:.15em;color:#326d69}
+.mock-hero h3{font:800 clamp(25px,3vw,39px)/1.05 Manrope;letter-spacing:-.06em;max-width:430px;margin:15px 0 12px;color:#17202b}
+.mock-hero p{font-size:11px;line-height:1.7;color:#52616d;max-width:390px;overflow-wrap:anywhere}
+.mock-cta{display:inline-block;margin-top:10px;padding:11px 15px;border-radius:999px;background:#17202b;color:#fff;font:800 8px Manrope;letter-spacing:.1em}
+.mock-cards{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;padding:13px;background:#fff}
+.mock-cards div{padding:12px 9px;border:1px solid #e5e8ec;border-radius:10px;display:grid;gap:8px}
+.mock-cards b{font:800 7px Manrope;color:#57706d}.mock-cards span{font-size:9px;color:#65717d}
+.mock-watermark{text-align:center;padding:10px;font:800 7px Manrope;letter-spacing:.14em;color:#75828e;background:#f4f3ef}
+.preview-foot{padding-top:17px}.preview-foot strong{font:700 12px Manrope}.preview-foot p{font-size:11px;line-height:1.7;margin:7px 0 13px}
+#mock-site[data-style="bold"] .mock-hero{background:linear-gradient(135deg,#202b4c,#452b55);color:white}
+#mock-site[data-style="bold"] .mock-hero h3,#mock-site[data-style="bold"] .mock-hero p{color:white}
+#mock-site[data-style="bold"] .mock-kicker{color:#9ef3df}
+#mock-site[data-style="elegant"] .mock-hero{background:linear-gradient(135deg,#eee5d8,#e7ded8)}
+#mock-site[data-style="elegant"] .mock-hero h3{font-family:Georgia,serif;font-weight:500}
+@media(max-width:850px){.builder-layout{grid-template-columns:1fr}.preview-shell{position:static}.mock-hero{padding:28px 18px}}
+@media(max-width:520px){.preview-heading{display:block}.preview-lock{display:inline-block;margin-top:12px}.mock-nav span{display:none}.mock-cards{grid-template-columns:1fr}.mock-cards div{display:flex;justify-content:space-between}}
