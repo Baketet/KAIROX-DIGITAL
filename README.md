@@ -6,18 +6,19 @@ KAIROX is an independent digital publication exploring technology and AI, footba
 https://baketet.github.io/KAIROX-DIGITAL/
 
 ## Editorial sections
-- `index.html` — publication homepage and featured dispatches
+- `index.html` — image-led homepage and mixed-topic discovery feed
 - `tech.html` — technology, AI and digital safety
 - `football.html` — football stories and tactical explainers
 - `discover.html` — digital tools, skills and online opportunity literacy
-- `article-*.html` — individual editorial articles
+- `article-*.html` — individual editorial articles with feature photography and share controls
 - `about.html` — publication mission and positioning
 - `contact.html` — editorial and business contact
 - `editorial.html` — sourcing, originality, corrections and disclosure standards
 - `privacy.html` — preliminary privacy notice
-- `media.css` / `media.js` — liquid-glass editorial styling and small client-side enhancements
+- `media.css` / `media.js` — liquid-glass styling, responsive image cards, story search, topic filters and native share/copy interaction
 
-The visual direction intentionally retains the existing premium dark interface: translucent glass panels, soft cyan/blue/violet light, restrained gradients, responsive layouts and subtle motion.
+## Experience and design
+The visual direction retains the premium dark liquid-glass identity with translucent panels, cyan/blue/violet light and responsive layouts. The homepage and category pages use an image-first editorial feed. Feature images are served from the Unsplash CDN and use lazy loading. Story images open their corresponding article pages; category cards open their relevant sections; navigation and footer links lead to real pages. The homepage feed supports topic filtering and text search. Article pages include a share action that uses the device share sheet where available, otherwise copies the story URL.
 
 ## Publishing and monetization status
 The site is a static publication hosted on GitHub Pages. It currently has no user accounts, newsletter, comments, analytics integration, advertising tags, affiliate tracking, payment processing or CMS. No advertising revenue is currently being generated.
@@ -36,7 +37,7 @@ This scaffold is not connected to the public KAIROX publication, has not been de
 ## Search basics
 - `robots.txt` allows public crawling and points to `sitemap.xml`.
 - Canonical URLs use the current GitHub Pages address.
-- Each editorial page includes a title and description.
+- Editorial pages include titles and descriptions.
 - Search Console ownership verification and analytics are not yet configured.
 
 ## Development
